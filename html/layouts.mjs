@@ -56,6 +56,7 @@ const layouts = [
             noise: true,
         },
         exemples: [
+            ['好好', '说话', '能不能'],
             // [
             //     '媽的',
             //     '好熱',
